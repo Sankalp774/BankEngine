@@ -1,7 +1,5 @@
 # BankEngine — Concurrent Banking Simulation
 
-![BankEngine project poster](docs/artwork/project-poster.png)
-
 > **Created:** (2026-01-29)  
 > **Latest update:** (2026-07-22) — Real concurrency banking engine + race tests + throughput benchmark
 
